@@ -23,4 +23,5 @@
 
 ## Фото
 
-![Моё фото](Downloads/laptop.png
+![Моё фото](./laptop.png)
+
